@@ -1,4 +1,3 @@
-## Configuration
 Add your configuration in `config/env_[CONTEXT].json`
 
 The following configuration options are available
