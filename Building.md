@@ -9,20 +9,20 @@ Of course you can also building manually besides our CI tools.
 * nodejs LTS v6.x
 * libsecret-1-dev
 
-**Build only**
+**Build only**\
 `npm run build-linux`
 
-**Build and draft release to github**
+**Build and draft release to github**\
 `npm run release-linux`
 
 ## OSX
 **Requirements**
 * XCode
 
-**Build only**
+**Build only**\
 `npm run build-osx`
 
-**Build and draft release to github**
+**Build and draft release to github**\
 `npm run release-osx`
 
 ## Windows
@@ -32,10 +32,11 @@ Of course you can also building manually besides our CI tools.
 
 If you do not want to sign your build you can also leave out CSC_LINK and CSC_LINK.
 
-**Build only**
+**Build only**\
 `CSC_LINK=/path/to/p12/cert CSC_KEY_PASSWORD=p12_key_password npm run build-win`
 
-**Build and draft release to github**
+**Build and draft release to github**\
 `CSC_LINK=/path/to/p12/cert CSC_KEY_PASSWORD=p12_key_password npm run release-win`
 
 # Release
+npm run release-* automatically drafts releases to github. See balloon desktop client [releases](https://github.com/gyselroth/balloon-client-desktop/releases).
