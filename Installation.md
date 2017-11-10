@@ -14,9 +14,11 @@ You can download the deb file directly from the latest [release](https://github.
 
 ## Install via apt (Recommended)
 The recommended way is to install the client via the apt repository:
-`echo "deb https://dl.bintray.com/gyselroth/balloon-stable stable main" | sudo tee -a /etc/apt/sources.list`
-`sudo apt-get update`
-`sudo apt-get install balloon-desktop`
+```bash
+echo "deb https://dl.bintray.com/gyselroth/balloon-stable stable main" | sudo tee -a /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get install balloon-desktop
+```
 
 # Linux (Rpm based distribution)
 For rpm based distributions you are required to grab the rpm from  the lastest [release](https://github.com/gyselroth/balloon-client-desktop/releases/latest). 
