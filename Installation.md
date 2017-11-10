@@ -1,0 +1,26 @@
+# Windows 
+Go grab the latest [release](https://github.com/gyselroth/balloon-client-desktop/releases/latest) and download the .exe desktop client. You can install the exe either as non-administrator into your profile or as administrator system wide.
+The desktop client does register itself as auto start application after it was started for the first time.
+It does automatically check for updates and install them after either restarting the client or manually executed.
+
+# Mac OS
+Go grab the latest [release](https://github.com/gyselroth/balloon-client-desktop/releases/latest) and download the .dmg desktop client. You need administrator privileges to drop the application into the program folder or alternatively as non-administrator drop it into your profile.
+The desktop client does register itself as auto start application after it was started for the first time.
+It does automatically check for updates and install them after either restarting the client or manually executed.
+
+
+# Linux (Deb based distribution)
+You can download the deb file directly from the latest [release](https://github.com/gyselroth/balloon-client-desktop/releases/latest). But you won't receive any updates since automatic updates on debian get distributed via an apt repository.
+
+## Install via apt (Recommended)
+The recommended way is to install the client via the apt repository:
+`echo "deb https://dl.bintray.com/gyselroth/balloon-stable stable main" | sudo tee -a /etc/apt/sources.list`
+`sudo apt-get update`
+`sudo apt-get install balloon-desktop`
+
+# Linux (Rpm based distribution)
+For rpm based distributions you are required to grab the rpm from  the lastest [release](https://github.com/gyselroth/balloon-client-desktop/releases/latest). 
+There is not (yet) a yum repository.
+
+# Linux
+If you do not want a packaged bundle, you can grab the zipped archive from the latest [release](https://github.com/gyselroth/balloon-client-desktop/releases/latest).
