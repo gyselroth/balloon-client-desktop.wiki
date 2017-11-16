@@ -15,9 +15,21 @@ You can download the deb file directly from the latest [release](https://github.
 ## Install via apt (Recommended)
 The recommended way is to install the client via the apt repository:
 ```bash
-echo "deb https://dl.bintray.com/gyselroth/balloon-stable stable main" | sudo tee -a /etc/apt/sources.list
+echo "deb https://dl.bintray.com/gyselroth/balloon stable main" | sudo tee -a /etc/apt/sources.list
+wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=gyselroth | sudo apt-key add -
 sudo apt-get update
 sudo apt-get install balloon-desktop
+```
+
+## Install unstable and nightly packages via apt
+If you want using nightly or unstable packages you can install those repositories. Those repositories are not meant for production, use at own risk!
+```bash
+echo "deb https://dl.bintray.com/gyselroth/balloon unstable main" | sudo tee -a /etc/apt/sources.list
+```
+
+or for nightly:
+```bash
+echo "deb https://dl.bintray.com/gyselroth/balloon nightly main" | sudo tee -a /etc/apt/sources.list
 ```
 
 # Linux (Rpm based distribution)
